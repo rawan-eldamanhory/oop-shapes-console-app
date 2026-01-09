@@ -10,7 +10,7 @@ This C# console application demonstrates Object-Oriented Programming (OOP) conce
 - Encapsulation (private fields with getters/setters)
 - Method Overloading (`Circle.Area(double)`)
 - Static Class with Constants (`MyConstant.PI`)
-
+ 
 ## Classes
 - Circle – demonstrates method overloading and constants  
 - Rectangle – demonstrates encapsulation and constructors  
